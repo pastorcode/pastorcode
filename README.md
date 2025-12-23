@@ -4,7 +4,7 @@
 
 ## About Me
 
-I'm an experienced software engineer with a Computer Science degree from the Federal University of Petroleum Resources. Versatile in prototyping, designing, building, and maintaining scalable and robust software applications. With a diverse and promising skill set, I can effectively self-manage during independent projects and collaborate as part of a productive and solution-oriented team.
+I am an experienced software engineer with a Computer Science degree from the Federal University of Petroleum Resources and a Master’s degree in Digital Transformation from Nexford University, with strong experience in prototyping, designing, building, and maintaining scalable software applications. I work comfortably on independent projects, lead teams with clear direction, and collaborate effectively with cross-functional teams to deliver reliable, business-focused solutions.
 
 ## Contact
 
