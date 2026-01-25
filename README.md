@@ -37,7 +37,7 @@ I am an experienced software engineer with a Computer Science degree from the Fe
 
 ### Cloud
 
-- AWS (RDS, Beanstalk, Lambda, SQS, SNS, S3)
+-  CI/CD, AWS.(ECN, ECS,RDS, Beanstalk, Lambda, SQS, SNS, S3), Docker,  Kubernetes
 - Digital Ocean
 
 ### Stats
