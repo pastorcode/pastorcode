@@ -1,15 +1,15 @@
 # Olumide Daniel Ijinle-ife
 
-**Senior Backend Engineer & Engineering Lead** · Node.js · TypeScript · NestJS · Lagos, Nigeria
+**Senior Software Engineer & Engineering Lead** · Backend Systems · Fintech · AI Integrations & Automation · Lagos, Nigeria
 
 I design, build and run backend platforms, and lead the engineers who ship them.
 
 ## What I do
 
-- **Backend & platform engineering:** scalable services and APIs in Node.js, TypeScript and NestJS, built for reliability, security and clear contracts.
+- **Backend & platform engineering:** scalable services and APIs across Node.js/TypeScript, Java/Spring Boot and other backend frameworks, built for reliability, security and clear contracts.
 - **API & fintech integrations:** payments, core-banking and third-party integrations, KYC/KYB flows, and multi-tenant services.
 - **AI integrations & workflow automation:** I've delivered several AI integrations and automation projects. I’ll add project-specific write-ups as they’re ready.
-- **Cloud & delivery:** AWS (ECS, Lambda, RDS, SQS, SNS, S3), Docker, CI/CD pipelines, monitoring and production support.
+- **Cloud & delivery:** AWS, DigitalOcean, Docker, CI/CD pipelines, monitoring and production support.
 - **Engineering leadership:** I coordinate backend, frontend and mobile teams, set API and security standards, write technical specifications, review code, and hire and onboard engineers.
 
 ## Selected outcomes
@@ -18,9 +18,16 @@ I design, build and run backend platforms, and lead the engineers who ship them.
 - Kept production services at **99.5%+ uptime**.
 - Cut **API response times by 40%**.
 
-## Stack
+## Technical stack
 
-TypeScript · Node.js · NestJS · Express · PostgreSQL · MySQL · MongoDB · GraphQL · AWS · Docker · CI/CD
+- **Languages:** TypeScript, JavaScript, Java, Python, PHP, Go
+- **Backend frameworks & API technologies:** NestJS, Spring Boot, Express, Restify, Django, FastAPI, Flask, Laravel, GraphQL, REST, OpenAPI/Swagger
+- **Frontend:** Next.js
+- **Data & messaging:** PostgreSQL, MySQL, MongoDB, Redis, Prisma, TypeORM, BullMQ, Amazon SQS and SNS
+- **Cloud & infrastructure:** AWS (EC2, RDS, Lambda, S3, Elastic Beanstalk), DigitalOcean, Docker, Coolify, Nginx
+- **CI/CD, testing & operations:** GitHub Actions, automated testing, deployment automation, monitoring, observability and production incident management
+- **Integrations & real-time systems:** payment and banking APIs, KYC/KYB services, Socket.IO
+- **Engineering tools:** Git, Jira, Notion, Postman
 
 ## Education
 
