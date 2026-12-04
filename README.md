@@ -1,6 +1,6 @@
 # Olumide Daniel Ijinle-ife
 
-**Senior Software Engineer & Engineering Lead** · Backend Systems · Fintech · AI Integrations & Automation · Lagos, Nigeria
+**Senior Software Engineer** · Backend Systems · Fintech · AI Integrations & Automation · Lagos, Nigeria
 
 I design, build and run backend platforms, and lead the engineers who ship them.
 
@@ -20,7 +20,7 @@ I design, build and run backend platforms, and lead the engineers who ship them.
 
 ## Technical stack
 
-- **Languages:** TypeScript, JavaScript, Java, Python, PHP, Go
+- **Languages:** TypeScript, JavaScript, Java, Python, PHP, Go, Rust
 - **Backend frameworks & API technologies:** NestJS, Spring Boot, Express, Restify, Django, FastAPI, Flask, Laravel, GraphQL, REST, OpenAPI/Swagger
 - **Frontend:** Next.js
 - **Data & messaging:** PostgreSQL, MySQL, MongoDB, Redis, Prisma, TypeORM, BullMQ, Amazon SQS and SNS
