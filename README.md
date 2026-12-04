@@ -8,7 +8,7 @@ I design, build and run backend platforms, and lead the engineers who ship them.
 
 - **Backend & platform engineering:** scalable services and APIs in Node.js, TypeScript and NestJS, built for reliability, security and clear contracts.
 - **API & fintech integrations:** payments, core-banking and third-party integrations, KYC/KYB flows, and multi-tenant services.
-- **AI integrations & workflow automation:** I've built several AI integrations and automations into real products and internal workflows. Project write-ups are coming soon.
+- **AI integrations & workflow automation:** I've delivered several AI integrations and automation projects. I’ll add project-specific write-ups as they’re ready.
 - **Cloud & delivery:** AWS (ECS, Lambda, RDS, SQS, SNS, S3), Docker, CI/CD pipelines, monitoring and production support.
 - **Engineering leadership:** I coordinate backend, frontend and mobile teams, set API and security standards, write technical specifications, review code, and hire and onboard engineers.
 
