@@ -1,47 +1,32 @@
-# Daniel Ijinle-ife, OLUMIDE
+# Olumide Daniel Ijinle-ife
 
-![](https://komarev.com/ghpvc/?username=pastorcode&color=blue)
+**Senior Backend Engineer & Engineering Lead** · Node.js · TypeScript · NestJS · Lagos, Nigeria
 
-## About Me
+I design, build and run backend platforms, and lead the engineers who ship them.
 
-I am an experienced software engineer with a Computer Science degree from the Federal University of Petroleum Resources and a Master’s degree in Digital Transformation from Nexford University, with strong experience in prototyping, designing, building, and maintaining scalable software applications. I work comfortably on independent projects, lead teams with clear direction, and collaborate effectively with cross-functional teams to deliver reliable, business-focused solutions.
+## What I do
+
+- **Backend & platform engineering:** scalable services and APIs in Node.js, TypeScript and NestJS, built for reliability, security and clear contracts.
+- **API & fintech integrations:** payments, core-banking and third-party integrations, KYC/KYB flows, and multi-tenant services.
+- **AI integrations & workflow automation:** I've built several AI integrations and automations into real products and internal workflows. Project write-ups are coming soon.
+- **Cloud & delivery:** AWS (ECS, Lambda, RDS, SQS, SNS, S3), Docker, CI/CD pipelines, monitoring and production support.
+- **Engineering leadership:** I coordinate backend, frontend and mobile teams, set API and security standards, write technical specifications, review code, and hire and onboard engineers.
+
+## Selected outcomes
+
+- Built and run the backend for **Yivera**, a music distribution platform that delivers to **150+ streaming platforms**.
+- Kept production services at **99.5%+ uptime**.
+- Cut **API response times by 40%**.
+
+## Stack
+
+TypeScript · Node.js · NestJS · Express · PostgreSQL · MySQL · MongoDB · GraphQL · AWS · Docker · CI/CD
+
+## Education
+
+- MSc, Digital Transformation, Nexford University
+- BSc, Computer Science, Federal University of Petroleum Resources
 
 ## Contact
 
-- **Email:** [danieloluboies@gmail.com](mailto:danieloluboies@gmail.com) 📧
-- **Website:** [pastorcode.github.io](https://pastorcode.github.io/) 🌐
-- **LinkedIn:** [linkedin.com/in/pastorcode](https://www.linkedin.com/in/pastorcode/) ![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue)
-
-## Skills/Tech Stacks
-
-### Back End
-
-- Javascript/Typescript (NodeJs, ExpressJS, NestJs, Restify, FeatherJS, AdonisJS)
-- PHP (Laravel)
-- Python (Django, Flask)
-- GraphQL
-
-### Front End
-
-- HTML
-- CSS
-- Javascript
-- Jquery
-- NextJS
-
-### Database
-
-- MySQL
-- PostgreSQL
-- MongoDB
-
-### Cloud
-
--  CI/CD, AWS.(ECN, ECS,RDS, Beanstalk, Lambda, SQS, SNS, S3), Docker,  Kubernetes
-- Digital Ocean
-
-### Stats
-
-[![Anurag's GitHub stats-Dark](https://github-readme-stats.vercel.app/api?username=pastorcode&show_icons=true&theme=radical#gh-dark-mode-only)](https://github.com/anuraghazra/github-readme-stats#gh-dark-mode-only)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pastorcode&layout=compact&theme=radical)
-
+[LinkedIn](https://www.linkedin.com/in/pastorcode/) · [Website](https://pastorcode.github.io/) · [Email](mailto:danieloluboies@gmail.com)
